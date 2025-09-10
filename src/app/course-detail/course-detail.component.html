@@ -1,0 +1,13 @@
+<div *ngIf="course; else placeholder">
+  <label for="title">Title (Two-way binding):</label>
+  <!-- Two-way binding updates the title in real time across the UI -->
+  <input id="title" [(ngModel)]="course!.title" placeholder="Course Title" />
+
+  <label for="desc">Description:</label>
+  <textarea id="desc" [(ngModel)]="course!.description" rows="4"></textarea>
+
+  <p class="small">Edits are reflected instantly in the list because the same object reference is shared.</p>
+</div>
+<ng-template #placeholder>
+  <p>Select a course to see details.</p>
+</ng-template>

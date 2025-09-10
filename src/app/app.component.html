@@ -1,0 +1,23 @@
+<div class="container">
+  <h1>{{ title }}</h1>
+  <p class="small">Introduction to Angular & Core Building Blocks (EduLearn SPA)</p>
+
+  <div class="row">
+    <div class="card">
+      <h2>Course List</h2>
+      
+      <app-course-list
+        [courses]="courses"
+        (viewDetails)="onViewDetails($event)">
+      </app-course-list>
+    </div>
+
+    <div class="card">
+      <h2>Course Details</h2>
+      
+      <app-course-detail
+        [course]="selectedCourse">
+      </app-course-detail>
+    </div>
+  </div>
+</div>
